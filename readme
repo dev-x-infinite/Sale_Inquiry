@@ -1,0 +1,14 @@
+Create a py env  :  python -m venv sale_env
+
+Activate the env  : sale_env\Scripts\activate
+
+Install the dependencied  :  pip install -r requirements.txt
+
+
+
+
+You can update the data as require.
+
+import time
+
+from twilio.rest import Client
