@@ -9,6 +9,4 @@ Install the dependencied  :  pip install -r requirements.txt
 
 You can update the data as require.
 
-import time
-
-from twilio.rest import Client
+Change the prompt as required 
